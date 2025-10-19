@@ -1,0 +1,677 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class 12 Science With Neab</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+<style>
+    body {font-family: 'Roboto', sans-serif; margin:0; padding:0; background:#f4f4f4; color:#333;}
+    header {background:#1e3d59; color:white; padding:20px 0; text-align:center; position:sticky; top:0; z-index:1000;}
+    h1 {margin:0; font-size:2.5em;}
+    nav {display:flex; justify-content:center; flex-wrap:wrap; background:#f4f4f4; padding:10px;}
+    nav a {margin:5px 15px; text-decoration:none; color:#1e3d59; font-weight:bold;}
+    nav a:hover {color:#ff6e40;}
+    section {padding:40px 20px; max-width:1200px; margin:auto;}
+    .dark-mode {background:#121212; color:white;}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Class 12 Science With Neab</h1>
+    <button onclick="toggleDarkMode()" style="margin-top:10px; padding:8px 12px; border:none; border-radius:5px; cursor:pointer;">Toggle Dark/Light Mode</button>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#tools">Tools</a>
+    <a href="#videos">Videos & Quiz</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to Class 12 Science With Neab</h2>
+    <p>This platform provides all the essential notes, tools, and resources for Class 12 students (PCMB). 
+    Access NCERT-aligned summaries, download PDFs, use calculators, formulas, and much more in a single place.</p>
+    <p>Our goal is to make learning easy, interactive, and enjoyable!</p>
+</section>
+
+<script>
+    // Dark Mode Toggle
+    function toggleDarkMode() {
+        document.body.classList.toggle('dark-mode');
+    }
+</script>
+
+</body>
+</html>
+<section id="subjects">
+    <h2 style="text-align:center; margin-bottom:30px; font-size:28px;">Class 12 Science NCERT Chapters</h2>
+
+    <!-- Physics -->
+    <div style="margin-bottom:20px;">
+        <button onclick="toggleCollapse('physics')" style="width:100%; padding:12px; background:#1e3d59; color:white; font-size:18px; border:none; border-radius:8px; cursor:pointer;">Physics (14 Chapters)</button>
+        <div id="physics" style="display:none; margin-top:10px;">
+            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:15px;">
+                <div class="chapter-card"><h3>Electrostatics</h3><p>Electric charges at rest, Coulomb's law, electric field and potential.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Current Electricity</h3><p>Electric current, Ohm's law, resistances, Kirchhoff's laws.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Magnetic Effects of Current and Magnetism</h3><p>Magnetic fields, Biot-Savart law, Ampere's law, motion of charges.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Electromagnetic Induction</h3><p>Faraday's law, Lenz's law, self & mutual induction, transformers.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Alternating Current</h3><p>AC circuits, reactance, resonance, power in AC circuits.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Electromagnetic Waves</h3><p>Electromagnetic spectrum, properties, and applications.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Optics</h3><p>Reflection, refraction, lenses, wave optics, interference, diffraction, polarization.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Dual Nature of Matter and Radiation</h3><p>Photoelectric effect, wave-particle duality, de Broglie wavelength.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Atoms</h3><p>Bohr's model, atomic spectra, quantum numbers.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Nuclei</h3><p>Nuclear structure, radioactivity, nuclear reactions.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Semiconductor Electronics</h3><p>Diodes, transistors, logic gates, applications.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Communication Systems</h3><p>Modulation, transmission, signals, basics of communication.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Motion of System of Particles & Rigid Body</h3><p>Center of mass, torque, angular momentum, rotational motion.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Gravitation</h3><p>Universal law of gravitation, satellite motion, escape velocity.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chemistry -->
+    <div style="margin-bottom:20px;">
+        <button onclick="toggleCollapse('chemistry')" style="width:100%; padding:12px; background:#ff6e40; color:white; font-size:18px; border:none; border-radius:8px; cursor:pointer;">Chemistry (16 Chapters)</button>
+        <div id="chemistry" style="display:none; margin-top:10px;">
+            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:15px;">
+                <div class="chapter-card"><h3>Solid State</h3><p>Crystalline solids, unit cells, packing, types of crystals.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Solutions</h3><p>Concentration, Raoult's law, colligative properties.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Electrochemistry</h3><p>Electrolytic and galvanic cells, EMF, electrode potential.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Chemical Kinetics</h3><p>Reaction rates, order, molecularity, collision theory.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Surface Chemistry</h3><p>Adsorption, catalysis, colloids, emulsions.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>General Principles & Isolation of Elements</h3><p>Extraction processes, metallurgy, principles of isolation.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>p-Block Elements</h3><p>Group 13 & 14 elements, properties, compounds.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>d-Block Elements</h3><p>Transition metals, properties, complex formation.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>f-Block Elements</h3><p>Lanthanides & Actinides, properties, electronic configuration.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>s-Block Elements</h3><p>Alkali & Alkaline earth metals, properties, compounds.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Hydrogen & Its Compounds</h3><p>Hydrides, water, hydrogen peroxide.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Carbon & Its Compounds</h3><p>Structure, homologous series, functional groups, reactions.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Chemistry of Nitrogen</h3><p>Ammonia, nitric acid, nitrogen compounds, reactions.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Chemistry of Oxygen Family</h3><p>Oxygen, sulfur, oxides, compounds.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Chemistry of Halogens</h3><p>Properties, compounds, reactions of halogens.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Chemistry of Noble Gases</h3><p>Properties, uses, inert gases and compounds.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Maths -->
+    <div style="margin-bottom:20px;">
+        <button onclick="toggleCollapse('maths')" style="width:100%; padding:12px; background:#0b8457; color:white; font-size:18px; border:none; border-radius:8px; cursor:pointer;">Mathematics (13 Chapters)</button>
+        <div id="maths" style="display:none; margin-top:10px;">
+            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:15px;">
+                <div class="chapter-card"><h3>Relations and Functions</h3><p>Types of relations, functions, composition, inverse functions.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Inverse Trigonometric Functions</h3><p>Principal values, properties, equations.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Matrices</h3><p>Matrix operations, types, determinants, inverse.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Determinants</h3><p>Properties, evaluation, applications in solving equations.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Continuity & Differentiability</h3><p>Limits, continuity, differentiability, derivative applications.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Applications of Derivatives</h3><p>Rate of change, maxima/minima, tangents & normals.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Integrals</h3><p>Indefinite & definite integrals, methods, properties.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Applications of Integrals</h3><p>Area under curves, volume of revolution.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Differential Equations</h3><p>Formation, solution, applications in real life.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Vector Algebra</h3><p>Vectors, operations, scalar and vector products.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Three Dimensional Geometry</h3><p>Lines, planes, distance, angle between lines & planes.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Probability</h3><p>Random experiments, probability rules, distributions.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Linear Programming</h3><p>Formulation, graphical method, feasible & infeasible solutions.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Biology -->
+    <div style="margin-bottom:20px;">
+        <button onclick="toggleCollapse('biology')" style="width:100%; padding:12px; background:#9c27b0; color:white; font-size:18px; border:none; border-radius:8px; cursor:pointer;">Biology (16 Chapters)</button>
+        <div id="biology" style="display:none; margin-top:10px;">
+            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:15px;">
+                <div class="chapter-card"><h3>Reproduction in Organisms</h3><p>Asexual and sexual reproduction, methods, examples.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Sexual Reproduction in Flowering Plants</h3><p>Structure, pollination, fertilization, seed formation.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Human Reproduction</h3><p>Reproductive organs, gametogenesis, fertilization, pregnancy.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Reproductive Health</h3><p>Contraception, STDs, maternal health, population control.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Principles of Inheritance and Variation</h3><p>Mendelian inheritance, laws, genetic disorders.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Molecular Basis of Inheritance</h3><p>DNA, RNA, replication, transcription, translation.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Evolution</h3><p>Theories, speciation, natural selection, evolutionary history.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Human Health and Disease</h3><p>Pathogens, immunity, diseases, prevention and treatment.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Strategies for Enhancement in Food Production</h3><p>Crop improvement, animal husbandry, biotechnology applications.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Microbes in Human Welfare</h3><p>Role in industry, medicine, environment, and agriculture.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Biotechnology: Principles and Processes</h3><p>Cloning, genetic engineering, tools and techniques.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Biotechnology and Its Applications</h3><p>Medical, agricultural, industrial applications.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Organisms and Populations</h3><p>Population interactions, growth, life history strategies.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Ecosystem</h3><p>Components, energy flow, food chains/webs, productivity.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Biodiversity and Conservation</h3><p>Levels of biodiversity, threats, conservation strategies.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+                <div class="chapter-card"><h3>Environmental Issues</h3><p>Pollution, climate change, sustainable development.</p><a href="#" target="_blank"><button>Download PDF</button></a></div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<script>
+function toggleCollapse(id){
+    let section = document.getElementById(id);
+    section.style.display = section.style.display === "none" ? "block" : "none";
+}
+</script>
+
+<style>
+.chapter-card {
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.12);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.chapter-card:hover {
+    transform: translateY(-3px);
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+.chapter-card button {
+    margin-top:10px;
+    padding:8px 12px;
+    background:#1e3d59;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    transition: background 0.2s;
+}
+.chapter-card button:hover {
+    background:#16324a;
+}
+</style>
+<section id="tools" style="padding:40px 20px; background:#f5f5f5;">
+    <h2 style="text-align:center; margin-bottom:30px; font-size:28px;">Student Tools</h2>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px;">
+
+        <!-- Scientific Calculator -->
+        <div class="tool-card">
+            <h3>Scientific Calculator</h3>
+            <input type="text" id="calc-screen" style="width:100%; padding:10px; margin-bottom:10px; font-size:18px;" readonly>
+            <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:5px; margin-bottom:10px;">
+                <button onclick="calcPress('7')">7</button>
+                <button onclick="calcPress('8')">8</button>
+                <button onclick="calcPress('9')">9</button>
+                <button onclick="calcPress('/')">÷</button>
+                <button onclick="calcClear()">C</button>
+
+                <button onclick="calcPress('4')">4</button>
+                <button onclick="calcPress('5')">5</button>
+                <button onclick="calcPress('6')">6</button>
+                <button onclick="calcPress('*')">×</button>
+                <button onclick="calcDel()">⌫</button>
+
+                <button onclick="calcPress('1')">1</button>
+                <button onclick="calcPress('2')">2</button>
+                <button onclick="calcPress('3')">3</button>
+                <button onclick="calcPress('-')">−</button>
+                <button onclick="calcPress('(')">(</button>
+
+                <button onclick="calcPress('0')">0</button>
+                <button onclick="calcPress('.')">.</button>
+                <button onclick="calcPress('+')">+</button>
+                <button onclick="calcPress(')')">)</button>
+                <button onclick="calcEquals()">=</button>
+
+                <!-- Advanced functions -->
+                <button onclick="calcPress('Math.sin(')">sin</button>
+                <button onclick="calcPress('Math.cos(')">cos</button>
+                <button onclick="calcPress('Math.tan(')">tan</button>
+                <button onclick="calcPress('Math.log10(')">log</button>
+                <button onclick="calcPress('Math.sqrt(')">√</button>
+
+                <button onclick="calcPress('Math.pow(')">x^y</button>
+                <button onclick="calcPress('Math.PI')">π</button>
+                <button onclick="calcPress('Math.E')">e</button>
+                <button onclick="calcPress('Math.factorial(')">n!</button>
+                <button onclick="calcPress('Math.abs(')">abs</button>
+            </div>
+        </div>
+
+        <!-- Unit Converter -->
+        <div class="tool-card">
+            <h3>Unit Converter</h3>
+            <label>Type:</label>
+            <select id="unit-type" onchange="populateUnits()">
+                <option value="length">Length</option>
+                <option value="mass">Mass</option>
+                <option value="temperature">Temperature</option>
+                <option value="speed">Speed</option>
+                <option value="energy">Energy</option>
+            </select>
+            <div style="display:flex; margin-top:10px; gap:5px;">
+                <input type="number" id="unit-input" placeholder="Enter value" style="flex:1; padding:8px;">
+                <select id="unit-from" style="flex:1;"></select>
+                <select id="unit-to" style="flex:1;"></select>
+            </div>
+            <button onclick="convertUnit()" style="margin-top:10px;">Convert</button>
+            <p id="unit-result" style="margin-top:10px; font-weight:bold;"></p>
+        </div>
+
+        <!-- Formula Sheet -->
+        <div class="tool-card">
+            <h3>Physics & Maths Formula Sheet</h3>
+            <p>Click a formula to copy:</p>
+            <ul id="formula-list">
+                <li onclick="copyFormula('v = u + at')">v = u + at</li>
+                <li onclick="copyFormula('s = ut + 1/2at²')">s = ut + ½at²</li>
+                <li onclick="copyFormula('F = ma')">F = ma</li>
+                <li onclick="copyFormula('P = IV')">P = IV</li>
+                <li onclick="copyFormula('A = πr²')">Area of Circle: A = πr²</li>
+                <li onclick="copyFormula('V = IR')">V = IR</li>
+            </ul>
+        </div>
+
+        <!-- Periodic Table -->
+        <div class="tool-card">
+            <h3>Periodic Table</h3>
+            <p>Hover or click an element for info:</p>
+            <div id="periodic-table" style="display:grid; grid-template-columns:repeat(18,30px); gap:2px;"></div>
+            <p id="element-info" style="margin-top:10px; font-weight:bold;"></p>
+        </div>
+
+    </div>
+</section>
+
+<script>
+// Calculator functions
+let calcExp = '';
+function calcPress(val){ calcExp += val; document.getElementById('calc-screen').value = calcExp; }
+function calcClear(){ calcExp=''; document.getElementById('calc-screen').value = ''; }
+function calcDel(){ calcExp = calcExp.slice(0,-1); document.getElementById('calc-screen').value = calcExp; }
+function calcEquals(){ try { document.getElementById('calc-screen').value = eval(calcExp); calcExp=''; } catch(e){ document.getElementById('calc-screen').value='Error'; calcExp=''; } }
+
+// Unit Converter
+const units = {
+    length: {m:1, km:1000, cm:0.01, mm:0.001},
+    mass: {kg:1, g:0.001, mg:0.000001, ton:1000},
+    temperature: {C: 'C', F: 'F', K:'K'},
+    speed: {mps:1, kmph:0.277778, mph:0.44704},
+    energy: {J:1, kJ:1000, cal:4.184, kcal:4184}
+};
+function populateUnits(){
+    let type=document.getElementById('unit-type').value;
+    let from=document.getElementById('unit-from'); from.innerHTML='';
+    let to=document.getElementById('unit-to'); to.innerHTML='';
+    for(let u in units[type]){
+        from.innerHTML+=`<option value="${u}">${u}</option>`;
+        to.innerHTML+=`<option value="${u}">${u}</option>`;
+    }
+}
+populateUnits();
+function convertUnit(){
+    let type=document.getElementById('unit-type').value;
+    let val=parseFloat(document.getElementById('unit-input').value);
+    let from=document.getElementById('unit-from').value;
+    let to=document.getElementById('unit-to').value;
+    let result;
+    if(type==='temperature'){
+        if(from==='C' && to==='F') result = val*9/5 +32;
+        else if(from==='F' && to==='C') result = (val-32)*5/9;
+        else if(from==='C' && to==='K') result = val+273.15;
+        else if(from==='K' && to==='C') result = val-273.15;
+        else if(from==='F' && to==='K') result = (val-32)*5/9 +273.15;
+        else if(from==='K' && to==='F') result = (val-273.15)*9/5 +32;
+        else result=val;
+    } else {
+        result = val*units[type][from]/units[type][to];
+    }
+    document.getElementById('unit-result').innerText = `${val} ${from} = ${result} ${to}`;
+}
+
+// Formula sheet
+function copyFormula(f){ navigator.clipboard.writeText(f); alert(`Copied: ${f}`); }
+
+// Periodic Table (simplified example)
+const elements=[
+    {symbol:'H',name:'Hydrogen'}, {symbol:'He',name:'Helium'}, {symbol:'Li',name:'Lithium'}, {symbol:'Be',name:'Beryllium'},
+    {symbol:'B',name:'Boron'}, {symbol:'C',name:'Carbon'}, {symbol:'N',name:'Nitrogen'}, {symbol:'O',name:'Oxygen'},
+    {symbol:'F',name:'Fluorine'}, {symbol:'Ne',name:'Neon'}
+];
+let pt=document.getElementById('periodic-table');
+elements.forEach(el=>{
+    let div=document.createElement('div'); div.innerText=el.symbol;
+    div.style.background='#e0e0e0'; div.style.padding='5px'; div.style.textAlign='center'; div.style.cursor='pointer';
+    div.onclick=()=>{ document.getElementById('element-info').innerText=`${el.symbol} - ${el.name}`; };
+    pt.appendChild(div);
+});
+</script>
+
+<style>
+.tool-card{
+    background:white; padding:20px; border-radius:10px; box-shadow:0 3px 8px rgba(0,0,0,0.12);
+}
+.tool-card h3{margin-bottom:10px;}
+.tool-card button{padding:6px 10px; margin:2px; border:none; background:#1e3d59
+<section id="notes" style="padding:40px 20px;">
+    <h2 style="text-align:center; margin-bottom:30px; font-size:28px;">Class 12 Science Notes</h2>
+
+    <!-- Grid for subjects -->
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px;">
+
+        <!-- Physics Notes -->
+        <div class="subject-card">
+            <h3 onclick="toggleNotes('physics-notes')" style="cursor:pointer;">Physics Notes</h3>
+            <div id="physics-notes" style="display:none; margin-top:10px;">
+                <div class="chapter-note">
+                    <h4>Electrostatics</h4>
+                    <p>Study of charges at rest, Coulomb's law, electric field, potential, and capacitance.</p>
+                    <a href="#" target="_blank"><button>Download PDF</button></a>
+                    <button onclick="toggleRead('read-electro')">Read Online</button>
+                    <div id="read-electro" style="display:none; margin-top:10px;">
+                        <p>Detailed notes including formulas, diagrams, and example problems.</p>
+                    </div>
+                </div>
+                <div class="chapter-note">
+                    <h4>Current Electricity</h4>
+                    <p>Electric current, Ohm's law, series & parallel circuits, Kirchhoff's laws.</p>
+                    <a href="#" target="_blank"><button>Download PDF</button></a>
+                    <button onclick="toggleRead('read-current')">Read Online</button>
+                    <div id="read-current" style="display:none; margin-top:10px;">
+                        <p>Examples, derivations, and solved numerical problems.</p>
+                    </div>
+                </div>
+                <!-- Add all other Physics chapters similarly -->
+            </div>
+        </div>
+
+        <!-- Chemistry Notes -->
+        <div class="subject-card">
+            <h3 onclick="toggleNotes('chemistry-notes')" style="cursor:pointer;">Chemistry Notes</h3>
+            <div id="chemistry-notes" style="display:none; margin-top:10px;">
+                <div class="chapter-note">
+                    <h4>Solid State</h4>
+                    <p>Crystal lattices, unit cells, packing, types of solids.</p>
+                    <a href="#" target="_blank"><button>Download PDF</button></a>
+                    <button onclick="toggleRead('read-solid')">Read Online</button>
+                    <div id="read-solid" style="display:none; margin-top:10px;">
+                        <p>Complete theory with diagrams and solved numerical problems.</p>
+                    </div>
+                </div>
+                <div class="chapter-note">
+                    <h4>Solutions</h4>
+                    <p>Concentration terms, colligative properties, Raoult's law.</p>
+                    <a href="#" target="_blank"><button>Download PDF</button></a>
+                    <button onclick="toggleRead('read-solutions')">Read Online</button>
+                    <div id="read-solutions" style="display:none; margin-top:10px;">
+                        <p>Stepwise derivations and example problems.</p>
+                    </div>
+                </div>
+                <!-- Add all other Chemistry chapters similarly -->
+            </div>
+        </div>
+
+        <!-- Mathematics Notes -->
+        <div class="subject-card">
+            <h3 onclick="toggleNotes('maths-notes')" style="cursor:pointer;">Mathematics Notes</h3>
+            <div id="maths-notes" style="display:none; margin-top:10px;">
+                <div class="chapter-note">
+                    <h4>Relations and Functions</h4>
+                    <p>Types of relations, domain, range, composite and inverse functions.</p>
+                    <a href="#" target="_blank"><button>Download PDF</button></a>
+                    <button onclick="toggleRead('read-rel')">Read Online</button>
+                    <div id="read-rel" style="display:none; margin-top:10px;">
+                        <p>Formulas, example problems, solved questions.</p>
+                    </div>
+                </div>
+                <!-- Add all other Maths chapters similarly -->
+            </div>
+        </div>
+
+        <!-- Biology Notes -->
+        <div class="subject-card">
+            <h3 onclick="toggleNotes('biology-notes')" style="cursor:pointer;">Biology Notes</h3>
+            <div id="biology-notes" style="display:none; margin-top:10px;">
+                <div class="chapter-note">
+                    <h4>Reproduction in Organisms</h4>
+                    <p>Asexual and sexual reproduction methods, examples.</p>
+                    <a href="#" target="_blank"><button>Download PDF</button></a>
+                    <button onclick="toggleRead('read-reprod')">Read Online</button>
+                    <div id="read-reprod" style="display:none; margin-top:10px;">
+                        <p>Diagrams, life cycles, key points highlighted.</p>
+                    </div>
+                </div>
+                <!-- Add all other Biology chapters similarly -->
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script>
+function toggleNotes(id){
+    let el=document.getElementById(id);
+    el.style.display = el.style.display==='none' ? 'block':'none';
+}
+function toggleRead(id){
+    let el=document.getElementById(id);
+    el.style.display = el.style.display==='none' ? 'block':'none';
+}
+</script>
+
+<style>
+.subject-card{
+    background:white; padding:20px; border-radius:10px; box-shadow:0 3px 8px rgba(0,0,0,0.12);
+}
+.subject-card h3{background:#1e3d59; color:white; padding:8px; border-radius:6px; cursor:pointer;}
+.chapter-note{margin-top:15px; padding:10px; border-left:4px solid #1e3d59; background:#f9f9f9; border-radius:6px;}
+.chapter-note button{margin-top:5px; padding:6px 10px; border:none; background:#1e3d59; color:white; border-radius:6px; cursor:pointer;}
+.chapter-note button:hover{background:#16324a;}
+</style>
+<!-- Advanced Formula Sheet -->
+<div class="tool-card">
+    <h3>Advanced Formula Sheet</h3>
+    <input type="text" id="formula-search" placeholder="Search formula..." style="width:100%; padding:8px; margin-bottom:10px;">
+    
+    <!-- Physics Formulas -->
+    <div class="formula-category">
+        <h4 onclick="toggleFormula('physics-formulas')" style="cursor:pointer;">Physics</h4>
+        <div id="physics-formulas" style="display:none; margin-top:5px;">
+            <ul>
+                <li onclick="copyFormula('v = u + at')">v = u + at</li>
+                <li onclick="copyFormula('s = ut + 1/2at²')">s = ut + ½ at²</li>
+                <li onclick="copyFormula('F = ma')">F = ma</li>
+                <li onclick="copyFormula('P = IV')">P = IV</li>
+                <li onclick="copyFormula('E = mc²')">E = mc²</li>
+                <li onclick="copyFormula('V = IR')">V = IR</li>
+                <li onclick="copyFormula('C = Q/V')">Capacitance: C = Q/V</li>
+                <li onclick="copyFormula('v = fλ')">Wave: v = fλ</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Chemistry Formulas -->
+    <div class="formula-category">
+        <h4 onclick="toggleFormula('chem-formulas')" style="cursor:pointer;">Chemistry</h4>
+        <div id="chem-formulas" style="display:none; margin-top:5px;">
+            <ul>
+                <li onclick="copyFormula('M = m/n')">Molar Mass: M = m/n</li>
+                <li onclick="copyFormula('C1V1 = C2V2')">Dilution: C₁V₁ = C₂V₂</li>
+                <li onclick="copyFormula('ΔG = ΔH - TΔS')">Gibbs Free Energy: ΔG = ΔH - TΔS</li>
+                <li onclick="copyFormula('P = nRT/V')">Ideal Gas Law: P = nRT/V</li>
+                <li onclick="copyFormula('E = hc/λ')">Photon Energy: E = hc/λ</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Mathematics Formulas -->
+    <div class="formula-category">
+        <h4 onclick="toggleFormula('math-formulas')" style="cursor:pointer;">Mathematics</h4>
+        <div id="math-formulas" style="display:none; margin-top:5px;">
+            <ul>
+                <li onclick="copyFormula('a² + b² = c²')">Pythagoras: a² + b² = c²</li>
+                <li onclick="copyFormula('sin²θ + cos²θ = 1')">Trig Identity: sin²θ + cos²θ = 1</li>
+                <li onclick="copyFormula('d/dx(x^n) = nx^(n-1)')">Derivative: d/dx(x^n) = nx^(n-1)</li>
+                <li onclick="copyFormula('∫x^n dx = x^(n+1)/(n+1) + C')">Integration: ∫xⁿ dx = xⁿ⁺¹/(n+1) + C</li>
+                <li onclick="copyFormula('nCr = n!/r!(n-r)!')">Combination: nCr = n!/r!(n-r)!</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Biology Formulas -->
+    <div class="formula-category">
+        <h4 onclick="toggleFormula('bio-formulas')" style="cursor:pointer;">Biology</h4>
+        <div id="bio-formulas" style="display:none; margin-top:5px;">
+            <ul>
+                <li onclick="copyFormula('F = P/10⁵')">Population Formula example</li>
+                <li onclick="copyFormula('R = p+q')">Genetics: Allele Frequency R = p+q</li>
+                <li onclick="copyFormula('Nf = Ni × 2^n')">Population Growth: Nf = Ni × 2ⁿ</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<script>
+// Copy formula function
+function copyFormula(f){
+    navigator.clipboard.writeText(f);
+    alert(`Copied: ${f}`);
+}
+
+// Toggle formula category
+function toggleFormula(id){
+    let el = document.getElementById(id);
+    el.style.display = el.style.display === 'none' ? 'block' : 'none';
+}
+
+// Search formulas
+document.getElementById('formula-search').addEventListener('input', function(){
+    let term = this.value.toLowerCase();
+    document.querySelectorAll('.formula-category ul li').forEach(li=>{
+        li.style.display = li.innerText.toLowerCase().includes(term) ? 'block' : 'none';
+    });
+});
+</script>
+
+<style>
+.formula-category h4{cursor:pointer; background:#1e3d59; color:white; padding:6px; border-radius:6px; margin-top:10px;}
+.formula-category ul{list-style:none; padding-left:15px;}
+.formula-category ul li{padding:4px; margin:2px 0; cursor:pointer; border-radius:4px; background:#f0f0f0;}
+.formula-category ul li:hover{background:#d0e1f9;}
+</style>
+<!-- Advanced Offline AI-like Chatbot for Class 12 Science with Fuzzy Matching -->
+<div id="chatbot" style="position:fixed; bottom:20px; right:20px; width:360px; max-height:480px; background:#fff; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.3); display:flex; flex-direction:column; overflow:hidden; font-family:sans-serif; z-index:9999;">
+    <div id="chat-header" style="background:#1e3d59; color:white; padding:12px; cursor:pointer;">Neab AI - Class 12 Science <span style="float:right; cursor:pointer;" onclick="document.getElementById('chatbot').style.display='none';">✖</span></div>
+    <div id="chat-body" style="flex:1; padding:10px; overflow-y:auto; display:flex; flex-direction:column;"></div>
+    <div style="padding:10px; display:flex; gap:5px;">
+        <input type="text" id="chat-input" placeholder="Ask me anything..." style="flex:1; padding:8px; border-radius:6px; border:1px solid #ccc;">
+        <button onclick="sendChat()" style="padding:7px 12px; border:none; border-radius:6px; background:#1e3d59; color:white; cursor:pointer;">Send</button>
+    </div>
+</div>
+
+<script>
+// Knowledge base
+const knowledgeBase = {
+    "newton's second law": "Newton's second law: F = ma. Force equals mass × acceleration.",
+    "kinetic energy": "Kinetic energy: KE = 1/2 mv²",
+    "ohm's law": "Ohm's law: V = IR, Voltage = Current × Resistance.",
+    "capacitance formula": "Capacitance: C = Q/V, where Q is charge, V is voltage.",
+    "wave speed": "Wave speed: v = fλ, velocity = frequency × wavelength.",
+    "mole formula": "Mole formula: n = m/M, where n = moles, m = mass, M = molar mass.",
+    "ideal gas law": "Ideal Gas Law: PV = nRT",
+    "gibbs free energy": "ΔG = ΔH - TΔS, Gibbs free energy change.",
+    "photosynthesis": "Photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+    "pythagoras theorem": "a² + b² = c², where a and b are sides, c is hypotenuse.",
+    "trig identity": "sin²θ + cos²θ = 1",
+    "derivative": "d/dx(x^n) = nx^(n-1)",
+    "integration": "∫x^n dx = x^(n+1)/(n+1) + C",
+    "combination": "nCr = n!/r!(n-r)!",
+    "reproduction": "Reproduction can be asexual or sexual. Examples: Binary fission, flowering plants.",
+    "genetics": "Allele frequency formula: p + q = 1, Hardy-Weinberg principle.",
+    "population growth": "Nf = Ni × 2^n, Nf = final population, Ni = initial, n = generations."
+};
+
+// Synonyms
+const synonyms = {
+    "newton law": "newton's second law",
+    "ke": "kinetic energy",
+    "ohm": "ohm's law",
+    "capacitance": "capacitance formula",
+    "wave": "wave speed",
+    "mole": "mole formula",
+    "gas law": "ideal gas law",
+    "gibbs": "gibbs free energy",
+    "photosynthesis formula": "photosynthesis",
+    "pythagoras": "pythagoras theorem",
+    "trigonometry": "trig identity",
+    "derivatives": "derivative",
+    "integration formula": "integration",
+    "combinations": "combination",
+    "reproduce": "reproduction",
+    "genes": "genetics",
+    "population": "population growth"
+};
+
+// Fuzzy match function (simple)
+function fuzzyMatch(input, key){
+    input = input.toLowerCase();
+    key = key.toLowerCase();
+    let matchCount = 0;
+    for(let i=0;i<Math.min(input.length,key.length);i++){
+        if(input[i]===key[i]) matchCount++;
+    }
+    return matchCount / key.length; // similarity ratio
+}
+
+// Send Chat
+function sendChat(){
+    let input = document.getElementById('chat-input').value.trim();
+    if(!input) return;
+    appendMessage("You", input);
+    document.getElementById('chat-input').value = '';
+
+    input = input.toLowerCase();
+    let response = "Sorry! I can only answer Class 12 Science questions on formulas, definitions, or topics.";
+
+    // 1. Check synonyms
+    for(let syn in synonyms){
+        if(input.includes(syn)){
+            let key = synonyms[syn];
+            if(knowledgeBase[key]) {
+                response = knowledgeBase[key];
+                break;
+            }
+        }
+    }
+
+    // 2. Check main knowledgeBase keywords with fuzzy matching
+    if(response.startsWith("Sorry")){
+        let bestMatch = 0;
+        let bestKey = null;
+        for(let key in knowledgeBase){
+            let score = fuzzyMatch(input,key);
+            if(score > bestMatch && score>0.4){ // threshold
+                bestMatch = score;
+                bestKey = key;
+            }
+        }
+        if(bestKey) response = knowledgeBase[bestKey];
+    }
+
+    setTimeout(()=> appendMessage("Neab", response), 300);
+}
+
+// Append message
+function appendMessage(sender, msg){
+    let body = document.getElementById('chat-body');
+    let div = document.createElement('div');
+    div.style.marginBottom = "8px";
+    div.style.alignSelf = sender==="You"?"flex-end":"flex-start";
+    div.style.background = sender==="You"?"#d0e1f9":"#f0f0f0";
+    div.style.padding = "6px 10px";
+    div.style.borderRadius = "10px";
+    div.style.maxWidth = "80%";
+    div.style.wordWrap = "break-word";
+    div.innerText = sender + ": " + msg;
+    body.appendChild(div);
+    body.scrollTop = body.scrollHeight;
+}
+</script>
+
+<style>
+#chatbot input:focus{outline:none;}
+#chatbot button:hover{background:#16324a;}
+#chat-header:hover{opacity:0.9; transition:0.2s;}
+</style>
